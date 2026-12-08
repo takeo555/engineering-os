@@ -1,6 +1,6 @@
-# TODAY — 2026-12-07（Mon）
+# TODAY — 2026-12-08（Tue）
 
-生成: 2026-12-07 11:03 JST ／ 自動生成・手で編集しない
+生成: 2026-12-08 13:38 JST ／ 自動生成・手で編集しない
 
 > **今日の割り当ての正本はこの1ファイル。** 見出しの日付が今日でなければ使わないこと
 > （前日分を掴んでいる＝生成が遅れている。`build-context` を手動実行する）。
@@ -10,9 +10,9 @@
 
 Phase: Phase 2（CCAO-F期・2026-10-20〜2027-01-31）
 
-- **AI 3問**: Domain 2: Output Evaluation and Validation（21%・最重要）；Domain 1: Prompting and Task Execution（14%）；Domain 5: Configuration and Knowledge Management（12%）
-- **言語 3問**: Go / struct タグとJSON；Go / error handling；Python / generator
-- **ネットワーク 2問**: 6章 Webサーバ側の処理；3章 ハブ・スイッチ・ルータ
+- **AI 3問**: Domain 7: Troubleshooting and Optimization（10%）；Domain 3: Product and Model Selection（12%）；Domain 6: Governance, Risk, and Responsible Use（15%）
+- **言語 3問**: Go / goroutine/channel；Go / context；Go / error handling
+- **ネットワーク 2問**: 6章 Webサーバ側の処理；5章 ファイアウォール・キャッシュ・負荷分散
 
 「直近missあり」のカテゴリは、その1問を同じ分野の**別問題**に差し替える。
 
@@ -20,10 +20,10 @@ Phase: Phase 2（CCAO-F期・2026-10-20〜2027-01-31）
 
 | 項目 | 値 |
 |---|---|
-| Track | **Layered Architecture** |
+| Track | **DB / Table Design** |
 | Format | **Explain** |
 | Level | **L1** |
-| 回答環境 | キーボード想定 |
+| 回答環境 | モバイル想定 |
 | 想定所要時間 | 15分 |
 | 今日はセッション日か | はい |
 | 今日の記録 | 未保存 |
@@ -32,7 +32,7 @@ Track / Format / Level は AI が選び直さない。この表のとおりに�
 
 ## 3. 今日狙う弱点（1件だけ。問題文に弱点名を書かず、必ず表面化させる）
 
-- `W005` [High] HandlerとDomainの責務境界を正しく分離できない
+- `W001` [High] 論理削除と一意制約の衝突に気づけない
 
 ## 4. 直近5回（題材の重複を避ける）
 
@@ -44,6 +44,6 @@ Track / Format / Level は AI が選び直さない。この表のとおりに�
 
 ---
 
-<!-- eos:today date=2026-12-07 track=Layered Architecture format=Explain level=L1
-     targets=W005
+<!-- eos:today date=2026-12-08 track=DB / Table Design format=Explain level=L1
+     targets=W001
      phase=2 done=0 -->
