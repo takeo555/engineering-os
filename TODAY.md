@@ -1,6 +1,6 @@
-# TODAY — 2026-12-11（Fri）
+# TODAY — 2026-12-12（Sat）
 
-生成: 2026-12-11 19:37 JST ／ 自動生成・手で編集しない
+生成: 2026-12-12 16:51 JST ／ 自動生成・手で編集しない
 
 > **今日の割り当ての正本はこの1ファイル。** 見出しの日付が今日でなければ使わないこと
 > （前日分を掴んでいる＝生成が遅れている。`build-context` を手動実行する）。
@@ -10,9 +10,9 @@
 
 Phase: Phase 2（CCAO-F期・2026-10-20〜2027-01-31）
 
-- **AI 3問**: Domain 4: Workflow Integration and Solution Design（16%）；Domain 2: Output Evaluation and Validation（21%・最重要）；Domain 5: Configuration and Knowledge Management（12%）
-- **言語 3問**: Terraform / variable/output/locals；Terraform / HCL 基本構文；Go / slice/map の挙動
-- **ネットワーク 2問**: 4章 アクセス回線とプロバイダ；5章 ファイアウォール・キャッシュ・負荷分散
+- **AI 3問**: CCAO-F の7ドメイン；Domain 3: Product and Model Selection（12%）；Domain 5: Configuration and Knowledge Management（12%）
+- **言語 3問**: Go / context；Next.js / ルーティング；Go / context
+- **ネットワーク 2問**: 5章 ファイアウォール・キャッシュ・負荷分散；3章 ハブ・スイッチ・ルータ
 
 「直近missあり」のカテゴリは、その1問を同じ分野の**別問題**に差し替える。
 
@@ -21,9 +21,9 @@ Phase: Phase 2（CCAO-F期・2026-10-20〜2027-01-31）
 | 項目 | 値 |
 |---|---|
 | Track | **DB / Table Design** |
-| Format | **Design** |
+| Format | **Explain** |
 | Level | **L1** |
-| 回答環境 | キーボード想定 |
+| 回答環境 | モバイル想定 |
 | 想定所要時間 | 15分 |
 | 今日はセッション日か | はい |
 | 今日の記録 | 未保存 |
@@ -44,6 +44,6 @@ Track / Format / Level は AI が選び直さない。この表のとおりに�
 
 ---
 
-<!-- eos:today date=2026-12-11 track=DB / Table Design format=Design level=L1
+<!-- eos:today date=2026-12-12 track=DB / Table Design format=Explain level=L1
      targets=W001
      phase=2 done=0 -->
