@@ -1,6 +1,6 @@
-# TODAY — 2026-12-12（Sat）
+# TODAY — 2026-12-13（Sun）
 
-生成: 2026-12-12 19:44 JST ／ 自動生成・手で編集しない
+生成: 2026-12-13 15:06 JST ／ 自動生成・手で編集しない
 
 > **今日の割り当ての正本はこの1ファイル。** 見出しの日付が今日でなければ使わないこと
 > （前日分を掴んでいる＝生成が遅れている。`build-context` を手動実行する）。
@@ -10,9 +10,9 @@
 
 Phase: Phase 2（CCAO-F期・2026-10-20〜2027-01-31）
 
-- **AI 3問**: CCAO-F の7ドメイン；Domain 3: Product and Model Selection（12%）；Domain 5: Configuration and Knowledge Management（12%）
-- **言語 3問**: Go / context；Next.js / ルーティング；Go / context
-- **ネットワーク 2問**: 5章 ファイアウォール・キャッシュ・負荷分散；3章 ハブ・スイッチ・ルータ
+- **AI 3問**: Domain 4: Workflow Integration and Solution Design（16%）；Domain 6: Governance, Risk, and Responsible Use（15%）；Domain 2: Output Evaluation and Validation（21%・最重要）
+- **言語 3問**: Next.js / Server Actions；Next.js / Server Actions；Go / goroutine/channel
+- **ネットワーク 2問**: 2章 プロトコル・スタックとLANアダプタ；4章 アクセス回線とプロバイダ
 
 「直近missあり」のカテゴリは、その1問を同じ分野の**別問題**に差し替える。
 
@@ -44,6 +44,6 @@ Track / Format / Level は AI が選び直さない。この表のとおりに�
 
 ---
 
-<!-- eos:today date=2026-12-12 track=DB / Table Design format=Explain level=L1
+<!-- eos:today date=2026-12-13 track=DB / Table Design format=Explain level=L1
      targets=W001
      phase=2 done=0 -->
